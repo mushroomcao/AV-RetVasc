@@ -1,0 +1,7 @@
+# Four-stage training and label extraction
+torch
+torchvision
+numpy
+Pillow
+albumentations
+segmentation-models-pytorch
