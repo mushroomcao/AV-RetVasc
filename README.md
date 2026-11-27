@@ -1,6 +1,6 @@
 # AV-RetVasc model training and benchmarking
 
-This repository contains the model training and evaluation scripts used to validate and benchmark **AV-RetVasc: an ultra-wide-field retinal vascular segmentation dataset from real-world retinal vascular disease scenarios**. The comparison covers six retinal vessel segmentation models trained with a shared four-stage protocol, plus an independent 2D nnU-Net baseline.
+This repository provides a shared training entry point with built-in held-out evaluation for **AV-RetVasc: an ultra-wide-field retinal vascular segmentation dataset from real-world retinal vascular disease scenarios**. It benchmarks six retinal vessel segmentation models using a shared four-stage protocol and five-fold cross-validation.
 
 ## Setup and training
 
